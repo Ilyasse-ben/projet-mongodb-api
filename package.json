@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "dotevn": "^0.0.1-security",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  }
+}
